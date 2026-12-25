@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#172c31">
+  <link rel="icon" href="data:,">
+  <title>CALLE BRAVA — The Cat's Claw</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Calle Brava home"><span class="brand-mark">CB</span><span>CALLE <b>BRAVA</b></span></a>
+      <div class="chapter"><span class="live-dot"></span> CHAPTER 01 <i>·</i> EL BARRIO</div>
+      <button class="sound-button" id="soundBtn" aria-label="Toggle sound"><span class="sound-icon">♫</span><span class="sound-label">SOUND ON</span></button>
+    </header>
+    <section class="stage" aria-label="Calle Brava game">
+      <canvas id="game" width="960" height="540" aria-label="A side-scrolling boxing adventure"></canvas>
+      <div class="hud" id="hud" aria-hidden="true">
+        <div class="hero-card"><div class="avatar"><span>✦</span></div><div><div class="hud-name">MATEO <small>THE BARRIO BOXER</small></div><div class="health-track"><span id="healthFill"></span></div></div></div>
+        <div class="mission"><span class="mission-label">STREET CHALLENGE</span><strong id="missionText">Clear the block</strong><div class="enemy-count"><span class="skull">✦</span><span id="enemyText">0 / 6 troublemakers</span></div></div>
+        <div class="scorebox"><span>✧ &nbsp; SCORE</span><strong id="scoreText">0000</strong></div>
+      </div>
+      <div class="toast" id="toast"></div>
+      <div class="screen" id="screen">
+        <div class="screen-card">
+          <div class="eyebrow"><span></span> A BARRIO BEAT 'EM UP <span></span></div>
+          <h1 id="screenTitle">THE CAT'S<br><em>CLAW</em></h1>
+          <p id="screenCopy">Trouble's rolling into the neighborhood.<br>Good thing you brought a little backup.</p>
+          <div class="screen-details"><span>✦ &nbsp; ONE HERO, ONE VERY BRAVE CAT</span><span>♫ &nbsp; STREET SOUNDS INCLUDED</span></div>
+          <button class="play-button" id="playBtn"><span id="playLabel">STEP INTO THE STREET</span><b>↗</b></button>
+          <div class="start-hint" id="startHint">PRESS ENTER OR TAP TO PLAY</div>
+        </div>
+        <div class="screen-sticker">HECHO<br>CON <span>♥</span></div>
+      </div>
+      <div class="mobile-controls" id="mobileControls" aria-label="Touch controls">
+        <div class="move-controls"><button data-action="left" aria-label="Move left">←</button><button data-action="right" aria-label="Move right">→</button></div>
+        <div class="action-controls"><button class="cat-control" data-action="cat" aria-label="Send the kitten">🐾</button><button class="punch-control" data-action="punch" aria-label="Punch">✊</button></div>
+      </div>
+      <div class="caption" id="caption"><span>EL BARRIO</span><i>—</i> EVERY CORNER HAS A STORY</div>
+    </section>
+    <footer class="controls-bar">
+      <div class="control-group"><span class="key">A</span><span class="key">D</span><span class="key-caption">MOVE</span></div>
+      <div class="control-group"><span class="key wide">SPACE</span><span class="key-caption">BOX</span></div>
+      <div class="control-group"><span class="key wide cat-key">F</span><span class="key-caption">CALL NUBE</span></div>
+      <div class="controls-note">A good neighbor always has your back. <span>Even the tiny ones.</span></div>
+      <div class="footer-mark">V.01 <span>✦</span> 2026</div>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
